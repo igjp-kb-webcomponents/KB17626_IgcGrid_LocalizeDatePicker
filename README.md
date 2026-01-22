@@ -1,0 +1,2 @@
+# KB17626_IgcGrid_LocalizeDatePicker
+IgcGrid の date 列で使用されるポップアップカレンダーを日本語表示にする
