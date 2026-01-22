@@ -1,0 +1,8 @@
+section.igx-calendar-picker .igx-calendar-picker__dates {
+  flex-direction: row-reverse;
+}
+section.igx-calendar-picker .igx-calendar-picker__dates > span[role="button"]:last-of-type::after {
+  content: "年";
+  display: inline-block;
+  margin-left: -0.2rem;
+}
